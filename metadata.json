@@ -1,0 +1,6 @@
+{
+  "name": "Vitality Flow",
+  "description": "A premium, production-ready mobile wellness, mindfulness, and habits tracking application featuring rich bento-style stats, interactive nutrition/sleep logs, local persistence, and smart WhatsApp automation simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

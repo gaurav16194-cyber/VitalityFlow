@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0d631b;
+  --color-primary-container: #2e7d32;
+  --color-on-primary-container: #cbffc2;
+  --color-secondary: #005db7;
+  --color-secondary-container: #64a1ff;
+  --color-on-secondary-container: #003670;
+  --color-tertiary: #824600;
+  --color-tertiary-container: #a55b00;
+  --color-on-tertiary-container: #ffeee3;
+  --color-surface: #f7fbf0;
+  --color-background: #f7fbf0;
+  --color-on-surface: #181d17;
+  --color-on-background: #181d17;
+  --color-surface-container-low: #f1f5eb;
+  --color-surface-container-high: #e5eadf;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-highest: #e0e4da;
+  --color-surface-dim: #d7dbd2;
+  --color-outline: #707a6c;
+  --color-outline-variant: #bfcaba;
+
+  --font-sans: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Lexend", sans-serif;
+  --font-label: "Lexend", sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: "Lexend", sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .dark {
+    --color-primary: #81c784;
+    --color-primary-container: #1b5e20;
+    --color-on-primary-container: #cbffc2;
+    --color-secondary: #64b5f6;
+    --color-secondary-container: #0d47a1;
+    --color-on-secondary-container: #e3f2fd;
+    --color-tertiary: #ffb74d;
+    --color-tertiary-container: #e65100;
+    --color-on-tertiary-container: #fff3e0;
+    --color-surface: #121813;
+    --color-background: #090e0a;
+    --color-on-surface: #e1e8e2;
+    --color-on-background: #e1e8e2;
+    --color-surface-container-low: #1a221b;
+    --color-surface-container-high: #243026;
+    --color-surface-container-lowest: #0d130e;
+    --color-surface-container-highest: #2d3b2f;
+    --color-surface-dim: #18231a;
+    --color-outline: #899587;
+    --color-outline-variant: #3e4b3e;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.ease-spring {
+  transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.bg-glass {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Hide scrollbars for cleaner mobile design view */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
